@@ -1,5 +1,3 @@
-Welcome to the mycelium-fabric wiki!
-
 ## Scope and ownership
 
 **Central Package Management (CPM)** makes a shared file own NuGet dependency versions.
